@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Barcelona",
+    "slug": "barcelona",
+    "country": "Spain",
+    "continent": "Europe",
+    "dailyCost": 450,
+    "description": "Vibrant coastal city famous for Antoni Gaudí's architecture, including the Sagrada Família and Park Güell, Mediterranean beaches, and lively tapas bars."
+  },
+  {
+    "id": 2,
+    "name": "New York",
+    "slug": "new-york",
+    "country": "United States",
+    "continent": "North America",
+    "dailyCost": 850,
+    "description": "The bustling metropolis known as the Big Apple, featuring iconic landmarks like Central Park, the Statue of Liberty, Times Square, and Broadway theaters."
+  },
+  {
+    "id": 3,
+    "name": "Tokyo",
+    "slug": "tokyo",
+    "country": "Japan",
+    "continent": "Asia",
+    "dailyCost": 520,
+    "description": "A dazzling blend of ultramodern skyscrapers and historic temples, offering world-class sushi, Shibuya Crossing, and serene gardens."
+  },
+  {
+    "id": 4,
+    "name": "Rome",
+    "slug": "rome",
+    "country": "Italy",
+    "continent": "Europe",
+    "dailyCost": 420,
+    "description": "The Eternal City packed with ancient ruins such as the Colosseum and Roman Forum, Renaissance art in the Vatican Museums, and authentic Italian gelato."
+  },
+  {
+    "id": 5,
+    "name": "Paris",
+    "slug": "paris",
+    "country": "France",
+    "continent": "Europe",
+    "dailyCost": 560,
+    "description": "Global center for art, fashion, and gastronomy, renowned for the Eiffel Tower, the Louvre Museum, charming cafés, and romantic Seine river walks."
+  },
+  {
+    "id": 6,
+    "name": "Bangkok",
+    "slug": "bangkok",
+    "country": "Thailand",
+    "continent": "Asia",
+    "dailyCost": 180,
+    "description": "Energetic capital famous for ornate shrines like the Grand Palace, vibrant street life, floating markets, and world-renowned street food."
+  },
+  {
+    "id": 7,
+    "name": "Sydney",
+    "slug": "sydney",
+    "country": "Australia",
+    "continent": "Australia",
+    "dailyCost": 620,
+    "description": "Harbor city celebrated for the sail-shaped Sydney Opera House, Harbour Bridge, coastal walks, and the famous golden sands of Bondi Beach."
+  },
+  {
+    "id": 8,
+    "name": "Rio de Janeiro",
+    "slug": "rio-de-janeiro",
+    "country": "Brazil",
+    "continent": "South America",
+    "dailyCost": 290,
+    "description": "Seaside city famed for its Copacabana and Ipanema beaches, the towering Christ the Redeemer statue atop Mount Corcovado, and lively samba culture."
+  },
+  {
+    "id": 9,
+    "name": "Cape Town",
+    "slug": "cape-town",
+    "country": "South Africa",
+    "continent": "Africa",
+    "dailyCost": 260,
+    "description": "Port city on South Africa's southwest coast beneath Table Mountain, offering dramatic ocean views, botanical gardens, and nearby penguin colonies."
+  },
+  {
+    "id": 10,
+    "name": "Prague",
+    "slug": "prague",
+    "country": "Czech Republic",
+    "continent": "Europe",
+    "dailyCost": 280,
+    "description": "The City of a Hundred Spires, known for its preserved Old Town Square, Gothic churches, medieval Astronomical Clock, and historic Charles Bridge."
+  },
+  {
+    "id": 11,
+    "name": "Seoul",
+    "slug": "seoul",
+    "country": "South Korea",
+    "continent": "Asia",
+    "dailyCost": 390,
+    "description": "Dynamic metropolis where high-tech subways and pop culture meet royal palaces, bustling night markets, and scenic Bukhansan mountain trails."
+  },
+  {
+    "id": 12,
+    "name": "Lisbon",
+    "slug": "lisbon",
+    "country": "Portugal",
+    "continent": "Europe",
+    "dailyCost": 340,
+    "description": "Hilly coastal capital famous for pastel-colored buildings, vintage yellow trams, historic Alfama district, fado music, and pastéis de nata."
+  },
+  {
+    "id": 13,
+    "name": "Vancouver",
+    "slug": "vancouver",
+    "country": "Canada",
+    "continent": "North America",
+    "dailyCost": 610,
+    "description": "Bustling west coast seaport surrounded by mountains, offering lush Stanley Park, Granville Island market, and easy access to outdoor adventures."
+  },
+  {
+    "id": 14,
+    "name": "Marrakech",
+    "slug": "marrakech",
+    "country": "Morocco",
+    "continent": "Africa",
+    "dailyCost": 210,
+    "description": "Former imperial city famed for its maze-like medieval medina, vibrant Jemaa el-Fnaa square, colorful souks, and tranquil Jardin Majorelle."
+  },
+  {
+    "id": 15,
+    "name": "Buenos Aires",
+    "slug": "buenos-aires",
+    "country": "Argentina",
+    "continent": "South America",
+    "dailyCost": 240,
+    "description": "Cosmopolitan capital known for European-style architecture, passionate tango performances, colorful La Boca neighborhood, and famous steakhouses."
+  },
+  {
+    "id": 16,
+    "name": "Amsterdam",
+    "slug": "amsterdam",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "dailyCost": 540,
+    "description": "Known for its artistic heritage, elaborate canal system, narrow gabled houses, cycling culture, and the Van Gogh and Rijksmuseum collections."
+  },
+  {
+    "id": 17,
+    "name": "Singapore",
+    "slug": "singapore",
+    "country": "Singapore",
+    "continent": "Asia",
+    "dailyCost": 650,
+    "description": "Modern island city-state featuring futuristic Gardens by the Bay, Marina Bay Sands, spotless streets, and diverse hawker center cuisine."
+  },
+  {
+    "id": 18,
+    "name": "Reykjavik",
+    "slug": "reykjavik",
+    "country": "Iceland",
+    "continent": "Europe",
+    "dailyCost": 790,
+    "description": "World's northernmost capital, serving as a gateway to geothermal lagoons, dramatic volcanic landscapes, geysers, and the Northern Lights."
+  },
+  {
+    "id": 19,
+    "name": "Mexico City",
+    "slug": "mexico-city",
+    "country": "Mexico",
+    "continent": "North America",
+    "dailyCost": 230,
+    "description": "High-altitude capital celebrated for ancient Aztec temples, Frida Kahlo's Blue House, lush Chapultepec Park, and rich culinary traditions."
+  },
+  {
+    "id": 20,
+    "name": "Melbourne",
+    "slug": "melbourne",
+    "country": "Australia",
+    "continent": "Australia",
+    "dailyCost": 580,
+    "description": "Cultural capital renowned for its street-art-filled laneways, specialty coffee scene, Federation Square, and scenic Great Ocean Road trips."
+  }
+]
