@@ -1,4 +1,5 @@
 import { City } from '../types/city';
+import Link from 'next/link';
 
 export default function CityCard({ city }: { city: City }) {
     return (
@@ -18,6 +19,14 @@ export default function CityCard({ city }: { city: City }) {
                 <dd className="font-medium text-slate-900">{city.dailyCost} PLN</dd>
             </div>
             </dl>
+            <div className="mt-6">
+            <Link
+                href={`/cities/${city.slug}`}
+                className="text-sm font-medium text-blue-600 hover:underline"
+            >
+                View details
+            </Link>
+            </div>
         </article>
     );
 }
